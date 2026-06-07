@@ -1,0 +1,6 @@
+{
+  "name": "Touchline Tactician",
+  "description": "A legendary football manager simulator that generates brilliant late-game tactical masterplans and fiery, high-energy motivating speeches to turn any match around.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
